@@ -1,126 +1,41 @@
 # Harsh Nagoriya
 
-Software Development Engineer II at Amazon, currently working as a Tech Lead in Content Quality.
+Software Development Engineer II at **Amazon Web Services** · Amazon EC2 · Seattle area
 
-I build distributed systems and backend platforms, with recent work spanning multi-agent AI, agent memory, experimentation infrastructure, event-driven architectures, and cloud-native services.
+[Research](https://harshnagoriya.dev/research.html) · [Google Scholar](https://scholar.google.com/citations?user=cI0ZKq0AAAAJ) · [ResearchGate](https://www.researchgate.net/profile/Harsh-Nagoriya) · [Website](https://harshnagoriya.dev) · [LinkedIn](https://www.linkedin.com/in/harshnagoriya) · [Email](mailto:harsh@harshnagoriya.dev)
 
-I'm also a Bar Raiser-in-Training at Amazon and have experience interviewing and mentoring engineers.
+## Independent research
 
-[Portfolio](https://harshnagoriya.dev) · [LinkedIn](https://www.linkedin.com/in/harshnagoriya) · [Email](mailto:harsh@harshnagoriya.dev)
+I study how agents coordinate when they have different views of the same work. If one agent corrects a spending limit while another is preparing a booking, should the old quote still go through? If a supervisor sees no open tasks, can it safely stop?
 
----
+**Try the [workflow simulator](https://github.com/harshnagoriya/delegated-workflow-simulator#try-the-failure-case).** In this [five-task example](https://github.com/harshnagoriya/delegated-workflow-simulator/blob/main/study/balance_witness.csv), the supervisor’s counter reaches zero at tick 8. One worker keeps running until tick 20. Run the example with Python 3.12 to see how waiting for the parent report changes the decision.
 
-## What I work on
+```sh
+git clone https://github.com/harshnagoriya/delegated-workflow-simulator.git
+cd delegated-workflow-simulator
+python3 reproduce.py --quick
+```
 
-My work at Amazon sits at the intersection of backend engineering, distributed systems, and applied AI.
+### Papers and code
 
-Recent projects include:
+| Paper | Code and examples | Status |
+| --- | --- | --- |
+| [Semantic Coherence in Agent Memory](https://harshnagoriya.dev/assets/papers/semantic-coherence-2026.pdf) | [Trace which memories stay valid after a correction](https://github.com/harshnagoriya/semantic-memory-coherence) | Published · [DOI](https://doi.org/10.21863/ijdcc/2026.14.1.001) |
+| [Memory-Augmented LLM Agents at the Edge](https://harshnagoriya.dev/assets/papers/memory-augmented-llm-agents-2026.pdf) | [Calculate memory costs and test disconnected replicas](https://github.com/harshnagoriya/edge-agent-memory-benchmark) | Published · [DOI](https://doi.org/10.21863/jnis/2026.14.2.001) |
+| [Handoff Correctness in LLM Multi-Agent Systems](https://github.com/harshnagoriya/agent-handoff-verification/blob/main/paper/handoff.pdf) | [Check whether a worker still has authority after reassignment](https://github.com/harshnagoriya/agent-handoff-verification) | In press |
+| [Coordination Reliability in LLM Multi-Agent Systems](https://github.com/harshnagoriya/multi-agent-coordination-reliability/blob/main/paper/coordination.pdf) | [Distinguish repeated handoffs from verified progress](https://github.com/harshnagoriya/multi-agent-coordination-reliability) | In press |
+| [Memory as Distributed State in Multi-Agent LLM Systems](https://harshnagoriya.dev/research.html#distributed-state) | [Test whether a delayed write can undo a deletion](https://github.com/harshnagoriya/distributed-agent-memory) | Accepted |
+| [When a Source Changes](https://github.com/harshnagoriya/agent-memory-replay/blob/main/paper/source_changes-public.pdf) | [Replay a correction while a worker is using old data](https://github.com/harshnagoriya/agent-memory-replay) | Author manuscript |
+| [When Is a Delegated Agent Workflow Finished?](https://github.com/harshnagoriya/delegated-workflow-simulator/blob/main/paper/delegated-public.pdf) | [Compare eight stopping rules under report delays and loss](https://github.com/harshnagoriya/delegated-workflow-simulator) | Author manuscript |
 
-- Designing experimentation infrastructure for multi-agent AI systems, including autonomous workflows for hypothesis generation and content experiments.
-- Building the orchestration layer for an AI experimentation platform operating across 18+ global marketplaces.
-- Working on agent memory and platform capabilities for AI-driven systems.
-- Building a Figma-integrated localization service that reduced parts of the global launch process from roughly 8 weeks to 1 week.
-- Developing a distributed service for auditing and updating 1,500+ Prime marketing assets across 9+ marketplaces.
-- Designing a member-retention experimentation framework that coordinated workflows across 5+ teams.
-- Migrating a production content service from legacy load-balancing infrastructure to AWS Application Load Balancer with zero downtime.
-- Building a real-time event pipeline with AWS Kinesis for experimentation data.
+The first five repositories contain companion implementations and worked examples. The last two include experiments from the manuscripts. My [research page](https://harshnagoriya.dev/research.html) lists the full titles, coauthors, venues and BibTeX citations.
 
-I also spend time on technical leadership, system design, engineering reviews, operational improvements, and interviewing.
+## Engineering
 
----
+I joined **Amazon EC2** in October 2026. Before that, I was the tech lead for Content Quality at **Worldwide Prime**. I led development of the software that coordinated AI experiments across 18+ marketplaces. I also built a Figma preview service that let teams check localized content before launch, cutting the turnaround from eight weeks to one.
 
-## Before Amazon
+Before Amazon, I built backend services for mobile healthcare applications at **Audere**, supported academic computing and graduate courses at **Arizona State University**, and worked on Ethereum applications at the **Institute for Plasma Research**. My [earlier publications](https://harshnagoriya.dev/research.html#facemask) cover real-time computer vision.
 
-### Audere
+**Tools** · Java, Python, TypeScript, SQL, Spring Boot, AWS, Docker, Kubernetes and Terraform
 
-I worked as a Software Engineer at Audere, where I built backend and infrastructure components for production healthcare applications.
-
-My work included:
-
-- Serverless APIs with AWS API Gateway and Lambda
-- Python REST services
-- Terraform-based infrastructure
-- Database migrations with Alembic
-- CI/CD and automated testing with CircleCI
-- Android test automation with Espresso
-
-The systems supported multiple mobile applications and production workloads handling thousands of daily requests.
-
-### Arizona State University
-
-While completing my master's degree, I worked in two technical roles at ASU.
-
-**Computing Support**
-
-I supported software and infrastructure used by the Mathematics and Statistics department, including server-side applications, academic technology platforms, and several department servers.
-
-**Graduate Service Assistant**
-
-I supported graduate-level courses including Internet-Enabled Embedded Systems, Embedded Interfaces, and Computer Organization.
-
-### Institute for Plasma Research
-
-As a Project Engineer, I worked on Ethereum-based applications involving client-side and server-side components, system design documentation, and code reviews.
-
----
-
-## Tech
-
-**Languages**
-
-Java · Python · TypeScript · JavaScript · C++ · SQL · Bash
-
-**Backend**
-
-Spring Boot · Node.js · REST APIs · Microservices · Distributed Systems
-
-**AWS**
-
-Lambda · API Gateway · Kinesis · DynamoDB · S3 · SQS/SNS · ALB · Redshift · CDK
-
-**Infrastructure**
-
-Docker · Kubernetes · Terraform · Infrastructure as Code · CI/CD
-
-**Systems**
-
-Event-Driven Architecture · Large-Scale System Design · Platform Engineering · Experimentation Systems
-
-**AI**
-
-Multi-Agent Systems · Agent Orchestration · Agent Memory · Applied AI Infrastructure
-
----
-
-## Education
-
-**Arizona State University**  
-M.S. in Computer Science · 2021–2023
-
-**Dharmsinh Desai University**  
-B.Tech in Information Technology · 2017–2021
-
----
-
-## Earlier work
-
-Before my current focus on distributed systems and AI infrastructure, I worked extensively on computer vision, cloud computing, and embedded systems.
-
-Some of that work is still available in my repositories, including projects around:
-
-- Face recognition
-- Real-time face mask detection
-- Helmet detection
-- Machine learning
-- Cloud-based computer vision systems
-- IoT and embedded systems
-
-That work also led to academic publications in face recognition and real-time computer vision.
-
----
-
-## Current interests
-
-Distributed systems, AI agents, agent memory, backend infrastructure, developer platforms, and the engineering problems that appear when systems have to operate reliably at scale.
-
-More at [harshnagoriya.dev](https://harshnagoriya.dev).
+**Education** · M.S. in Computer Science, Arizona State University (2023) · B.Tech in Information Technology, Dharmsinh Desai University (2021)
